@@ -1,0 +1,21 @@
+body {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  min-height: 100vh;
+}
+
+.card {
+  border: none;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.btn-primary {
+  background-color: #2575fc;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1a5edb;
+  transform: scale(1.05);
+}
